@@ -1,4 +1,4 @@
 Integrantes:
 
-* Juan Andres Rodriguez
+* Juan Andres Rodriguez gay
 * Juan Pablo Rodriguez
