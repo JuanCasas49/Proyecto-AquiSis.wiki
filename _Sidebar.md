@@ -1,16 +1,16 @@
-* [Enunciado de proyecto](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/_new
+* [Enunciado de proyecto](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Enunciado-de-proyecto
 )
-* [Modelo Conceptual](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/_new
-)
-
-***
-* [Requerimientos](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/_new
-)
-* [Historias de usuario](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/_new
-)
-* [Backlog](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/_new
+* [Modelo Conceptual](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Modelo-Conceptual%5D
 )
 
 ***
-* [Diseño UML de la solucion](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/_new
+* [Requerimientos](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Requerimientos
+)
+* [Historias de usuario](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario
+)
+* [Backlog](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Backlog
+)
+
+***
+* [Diseño UML de la solucion](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Dise%C3%B1o-UML-de-la-solucion
 )
