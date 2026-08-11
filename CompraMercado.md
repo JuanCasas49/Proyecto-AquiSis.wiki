@@ -1,4 +1,6 @@
 Integrantes:
 
-* Juan Andres Rodriguez 
-* Juan Pablo Rodriguez
+| Nombre | Correo | Carrera |
+|-----------|-----------|-----------|
+| Juan Andres Rodriguez | Jrodriguezc49@ucentral.edu.co | Ingenieria de sistemas    |
+| Juan Pablo Rodriguez   | Jrodriguezv24@ucentral.edu.co | Ingenieria de sistemas    |
