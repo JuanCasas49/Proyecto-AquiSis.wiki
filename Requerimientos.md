@@ -14,8 +14,8 @@
 | ID | Requerimientos | Rol  | Usuario  |
 |-----------|-----------|-----------|-----------|
 | RNF01 | Facilidad de uso | @Admin | Andres R |
-| RNF02 | Seguridad | @Admin | Pablo R |
-| RNF03 | Rendimiento | @Admin | Andres R |
+| RNF02 | Seguridad | @Admin | Andres R |
+| RNF03 | Rendimiento | @Admin | Pablo R |
 | RNF04 | Compatibilidad | @Admin | Andres R |
 | RNF05 | Disponibilidad | @Admin | Pablo R|
 | RNF06 | Actualización | @Admin | Pablo R|
