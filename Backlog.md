@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Product Backlog</h1>
 <p>El backlog se organiza por <strong>épicas</strong> (agrupaciones funcionales) y se distribuye en <strong>sprints</strong> sugeridos según prioridad y dependencias técnicas.</p>
 <h2>Épicas</h2>
 
