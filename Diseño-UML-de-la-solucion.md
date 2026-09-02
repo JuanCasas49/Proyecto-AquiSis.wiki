@@ -168,7 +168,7 @@ sequenceDiagram
     App-->>A: "Precio actualizado"
 ```
 
-## 5. Notas de arquitectura sugerida
+## 5. Arquitectura sugerida
 
 - **Arquitectura en capas / cliente-servidor**: Frontend (web/móvil) ↔ API REST ↔ Base de datos relacional.
 - **Patrón sugerido**: MVC en backend, con capa de servicios independiente para reglas de negocio (cálculo de ahorro, validación de alertas).
