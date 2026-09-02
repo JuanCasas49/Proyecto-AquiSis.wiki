@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Enunciado del Proyecto</h1>
 <h2>Nombre del proyecto</h2>
 <p><strong>Comparador de Precios de Supermercados</strong></p>
 <h2>Problemática</h2>
