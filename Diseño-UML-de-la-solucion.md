@@ -1,5 +1,3 @@
-# Diseño UML de la Solución
-
 ## 1. Diagrama de casos de uso
 
 Actores: **Usuario Registrado** y **Administrador** (que hereda las capacidades del usuario).
