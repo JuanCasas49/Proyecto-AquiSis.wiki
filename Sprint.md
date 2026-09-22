@@ -6,3 +6,13 @@
 | RF-02 | Búsqueda de productos | 5 | Juan Pablo Rodriguez |
 | RF-02 | Comparación de precios entre supermercados | 8 | Santiago Parada Vela |
 | **Total PHU Sprint 1** | | **18** | |
+
+
+# Dayly´s Sprint 1
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| RF-01 |Juan Andrés Rodriguez | n/a | n/a | n/a|
+| RF-02 | Juan Pablo Rodriguez  | n/a | n/a | n/a|
+| RF-02 |Santiago Parada Vela | n/a | n/a | n/a|
+| **Total PHU Sprint 1** | | **18** | |
