@@ -4,7 +4,7 @@
 
 | Código HU | Nombre de HU | PHU* | Sprint #1 | Sprint #2 | Sprint #3 | Sprint #4 | Sprint #5 | Responsable |
 |:---------:|--------------|:----:|:---------:|:---------:|:---------:|:---------:|:---------:|-------------|
-| [RF-01](#[rf-01](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario)) | Preparación de ambiente y pagina principal | 5 | X | | | | | Juan Andres Rodriguez |
+| [RF-01](#https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Preparación de ambiente y pagina principal | 5 | X | | | | | Juan Andres Rodriguez |
 | [RF-02](#rf-02) | Búsqueda de productos | 5 | X | | | | | Juan Pablo Rodriguez |
 | [RF-03](#rf-03) | Comparación de precios entre supermercados | 8 | X | | | | | Santiago Parada Vela |
 | [RF-04](#rf-04) | Consulta y ordenamiento del precio más bajo | 3 | | X | | | | Juan Andres Rodriguez |
