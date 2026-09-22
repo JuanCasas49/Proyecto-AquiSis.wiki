@@ -9,6 +9,7 @@
 
 
 # Dayly´s Sprint 1
+### 21/09/2026 9:27 pm
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
