@@ -15,4 +15,4 @@
 | RF-01 |Juan Andrés Rodriguez | n/a | n/a | n/a|
 | RF-02 | Juan Pablo Rodriguez  | n/a | n/a | n/a|
 | RF-02 |Santiago Parada Vela | n/a | n/a | n/a|
-| **Total PHU Sprint 1** | | **18** | |
+| **Total PHU Sprint 1** |
