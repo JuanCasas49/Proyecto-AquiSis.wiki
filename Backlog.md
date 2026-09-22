@@ -1,29 +1,19 @@
-<html>
-<body>
-<p>El backlog se organiza por <strong>épicas</strong> (agrupaciones funcionales) y se distribuye en <strong>sprints</strong> sugeridos según prioridad y dependencias técnicas.</p>
-<h2>Épicas</h2>
+# Backlog
 
-Épica | Historias incluidas
--- | --
-E1 — Autenticación y perfil | HU-01, HU-02
-E2 — Catálogo y comparación de precios | HU-03, HU-04, HU-05
-E3 — Listas de mercado | HU-06, HU-07
-E4 — Registro y validación colaborativa de precios | HU-08, HU-09
-E5 — Alertas de precio | HU-10, HU-11
-E6 — Geolocalización | HU-12, HU-13
+## Producto Backlog Priorizado
 
-
-<p><strong>Total de puntos estimados:</strong> 56</p>
-<h2>Planificación sugerida por sprint (2 semanas c/u)</h2>
-<ul>
-<li><strong>Sprint 1</strong> (10 pts): Autenticación, edición de perfil y búsqueda de productos — bases del sistema.</li>
-<li><strong>Sprint 2</strong> (12 pts): Motor de comparación de precios y registro colaborativo — núcleo funcional del producto.</li>
-<li><strong>Sprint 3</strong> (18 pts): Validación de precios, listas de mercado y cálculo de ahorro — valor diferencial del producto.</li>
-<li><strong>Sprint 4</strong> (13 pts): Alertas de precio y geolocalización básica.</li>
-<li><strong>Sprint 5</strong> (3 pts): Visualización en mapa y ajustes finales / pulido de UX.</li>
-</ul>
-<blockquote>
-<p>Puedes trasladar esta tabla a un <strong>GitHub Project (tablero Kanban)</strong> vinculado al repositorio, usando columnas: <code>Backlog</code>, <code>Sprint actual</code>, <code>En progreso</code>, <code>En revisión</code>, <code>Hecho</code>, y etiquetar cada tarjeta con la épica y los puntos de historia.</p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html>
+| Código HU | Nombre de HU | PHU* | Sprint #1 | Sprint #2 | Sprint #3 | Sprint #4 | Sprint #5 | Responsable |
+|:---------:|--------------|:----:|:---------:|:---------:|:---------:|:---------:|:---------:|-------------|
+| [RF-01](#rf-01) | Registro, inicio de sesión y edición de perfil | 5 | X | | | | | Juan Andres Rodriguez |
+| [RF-02](#rf-02) | Búsqueda de productos | 5 | X | | | | | Juan Pablo Rodriguez |
+| [RF-03](#rf-03) | Comparación de precios entre supermercados | 8 | | X | | | | Santiago Parada Vela |
+| [RF-04](#rf-04) | Consulta y ordenamiento del precio más bajo | 3 | | X | | | | Juan Andres Rodriguez |
+| [RF-05](#rf-05) | Creación y gestión de lista de mercado | 5 | | X | | | | Juan Pablo Rodriguez |
+| [RF-06](#rf-06) | Cálculo del costo y ahorro de la lista de mercado | 8 | | X | | | | Santiago Parada Vela |
+| [RF-07](#rf-07) | Registro de precios y evidencia fotográfica | 5 | | | X | | | Juan Andres Rodriguez |
+| [RF-08](#rf-08) | Validación de precios reportados | 5 | | | X | | | Juan Pablo Rodriguez |
+| [RF-09](#rf-09) | Creación de alertas de precio | 5 | | | X | | | Santiago Parada Vela |
+| [RF-10](#rf-10) | Consulta, modificación y eliminación de alertas | 3 | | | | X | | Juan Andres Rodriguez |
+| [RF-11](#rf-11) | Consulta de supermercados cercanos | 5 | | | | X | | Juan Pablo Rodriguez |
+| [RF-12](#rf-12) | Visualización de supermercados en mapa interactivo | 8 | | | | | X | Santiago Parada Vela |
+| **Total PHU Sprint** | | **65** | **10** | **24** | **15** | **8** | **8** | |
