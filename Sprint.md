@@ -13,7 +13,7 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-| RF-01 |Juan Andrés Rodriguez | n/a | n/a | n/a|
+| RF-01 |Juan Andrés Rodriguez | Se configuró el entorno de desarrollo, repositorio y estructura inicial del proyecto. Se definió la estructura de la página principal. | No | Continuar con la construcción de la página principal y organizar los componentes iniciales. |
 | RF-02 | Juan Pablo Rodriguez  | n/a | n/a | n/a|
 | RF-02 |Santiago Parada Vela | n/a | n/a | n/a|
 | **Total PHU Sprint 1** |
