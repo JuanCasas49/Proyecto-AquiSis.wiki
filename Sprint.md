@@ -8,8 +8,30 @@
 | **Total PHU Sprint 1** | | **18** | |
 
 
-# Daily´s Sprint 1
+# Daily´s Sprint 2
 ### 21/09/2026 9:27 pm
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| RF-01 |Juan Andrés Rodriguez | n/a | n/a | n/a|
+| RF-02 | Juan Pablo Rodriguez  | n/a | n/a | n/a|
+| RF-02 |Santiago Parada Vela | n/a | n/a | n/a|
+| **Total PHU Sprint 1** |
+
+
+# Daily´s Sprint 3
+### 21/09/2026 9:07 pm
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| RF-01 |Juan Andrés Rodriguez | n/a | n/a | n/a|
+| RF-02 | Juan Pablo Rodriguez  | n/a | n/a | n/a|
+| RF-02 |Santiago Parada Vela | n/a | n/a | n/a|
+| **Total PHU Sprint 1** |
+
+
+# Daily´s Sprint 3
+### 26/09/2026 10:56 am
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
