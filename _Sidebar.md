@@ -1,6 +1,6 @@
 * [Enunciado de proyecto](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Enunciado-de-proyecto
 )
-* [Enunciado de proyecto](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Modelo-Conceptual
+* [Modelo Conceptual](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Modelo-Conceptual
 )
 
 ***
