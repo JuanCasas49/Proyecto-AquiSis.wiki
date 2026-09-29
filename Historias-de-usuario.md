@@ -14,6 +14,10 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Puntos:** 3 | **Prioridad:** Alta | **RF asociado:** RF-01
 
+**Mockup:**
+
+<img width="131" height="294" alt="image" src="https://github.com/user-attachments/assets/f59b7c04-a5c5-4e18-b4f2-9fc599538a3f" />
+
 ---
 
 ### HU-02 — Edición de perfil
@@ -24,6 +28,8 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 - Requiere confirmación de contraseña actual para cambios sensibles.
 
 **Puntos:** 2 | **Prioridad:** Media | **RF asociado:** RF-01
+
+**Mockup:**
 
 ---
 
@@ -36,6 +42,8 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Puntos:** 5 | **Prioridad:** Alta | **RF asociado:** RF-02
 
+**Mockup:**
+
 ---
 
 ### HU-04 — Comparación de precios entre supermercados
@@ -46,6 +54,8 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 - Si un precio tiene más de 30 días de antigüedad, se marca como "posiblemente desactualizado".
 
 **Puntos:** 5 | **Prioridad:** Alta | **RF asociado:** RF-03
+
+**Mockup:**
 
 ---
 
@@ -58,6 +68,8 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Puntos:** 2 | **Prioridad:** Alta | **RF asociado:** RF-04
 
+**Mockup:**
+
 ---
 
 ### HU-06 — Gestión de listas de mercado
@@ -68,6 +80,8 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 - Permite modificar cantidad de cada producto en la lista.
 
 **Puntos:** 5 | **Prioridad:** Alta | **RF asociado:** RF-05
+
+**Criterios de aceptación:**
 
 ---
 
