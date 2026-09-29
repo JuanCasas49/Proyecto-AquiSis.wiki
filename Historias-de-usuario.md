@@ -62,6 +62,9 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Mockup:**
 
+<img width="261" height="565" alt="image" src="https://github.com/user-attachments/assets/79ec30a3-a5b1-4ee3-8437-852ef6cde9e6" />
+
+
 ---
 
 ### HU-05 — Consultar el precio más bajo
@@ -74,6 +77,9 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 **Puntos:** 2 | **Prioridad:** Alta | **RF asociado:** RF-04
 
 **Mockup:**
+
+<img width="261" height="565" alt="image" src="https://github.com/user-attachments/assets/fd8f3f72-e8db-471b-ad5b-5e5726fa83dd" />
+
 
 ---
 
