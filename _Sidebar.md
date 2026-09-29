@@ -16,7 +16,7 @@
 )
 
 ***
-* [Desarrollo](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Sprint)
+* [Sprint](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Sprint)
 * [Daily´s](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Daily%C2%B4s)
 
 
