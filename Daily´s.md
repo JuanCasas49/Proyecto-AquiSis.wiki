@@ -3,7 +3,7 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-|[FR-1](Historia-de-Usuario-2)|Juan Andrés Rodriguez | Se configuró el entorno de desarrollo, repositorio y estructura inicial del proyecto. Se definió la estructura de la página principal. | No | Continuar con la construcción de la página principal y organizar los componentes iniciales. |
+|[FR-1] (Historia-de-Usuario-2)|Juan Andrés Rodriguez | Se configuró el entorno de desarrollo, repositorio y estructura inicial del proyecto. Se definió la estructura de la página principal. | No | Continuar con la construcción de la página principal y organizar los componentes iniciales. |
 |[FR-2](Historia-de-Usuario-2)| Juan Pablo Rodriguez  | Se analizaron los requerimientos para la búsqueda de productos y se definió cómo funcionará el buscador. | No | Crear la interfaz inicial del buscador y los campos necesarios. |
 | [FR-3](Historia-de-Usuario-2) |Santiago Parada Vela | Se analizaron los requerimientos para comparar precios y se definieron los datos necesarios para realizar la comparación.| No | Diseñar la estructura de la sección de comparación de precios. |
 
