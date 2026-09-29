@@ -3,9 +3,9 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-|[ FR-1 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario)|Juan Andrés Rodriguez | Se configuró el entorno de desarrollo, repositorio y estructura inicial del proyecto. Se definió la estructura de la página principal. | No | Continuar con la construcción de la página principal y organizar los componentes iniciales. |
-|[ FR-2 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario)| Juan Pablo Rodriguez  | Se analizaron los requerimientos para la búsqueda de productos y se definió cómo funcionará el buscador. | No | Crear la interfaz inicial del buscador y los campos necesarios. |
-| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se analizaron los requerimientos para comparar precios y se definieron los datos necesarios para realizar la comparación.| No | Diseñar la estructura de la sección de comparación de precios. |
+|[ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario)|Juan Andrés Rodriguez | Se configuró el entorno de desarrollo, repositorio y estructura inicial del proyecto. Se definió la estructura de la página principal. | No | Continuar con la construcción de la página principal y organizar los componentes iniciales. |
+|[ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario)| Juan Pablo Rodriguez  | Se analizaron los requerimientos para la búsqueda de productos y se definió cómo funcionará el buscador. | No | Crear la interfaz inicial del buscador y los campos necesarios. |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se analizaron los requerimientos para comparar precios y se definieron los datos necesarios para realizar la comparación.| No | Diseñar la estructura de la sección de comparación de precios. |
 
 
 # Daily´s Sprint 2
@@ -13,9 +13,9 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-| [ FR-1 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se avanzó en el diseño de la página principal y se agregaron los elementos principales de navegación. | No | Completar la estructura visual de la página principal. |
-| [ FR-2 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se desarrolló la interfaz inicial para ingresar el nombre del producto que se desea buscar. | No | Implementar la funcionalidad básica de búsqueda. |
-| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se creó la estructura inicial para mostrar los productos y sus precios según el supermercado. | No | Continuar con la organización de los resultados de comparación. |
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se avanzó en el diseño de la página principal y se agregaron los elementos principales de navegación. | No | Completar la estructura visual de la página principal. |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se desarrolló la interfaz inicial para ingresar el nombre del producto que se desea buscar. | No | Implementar la funcionalidad básica de búsqueda. |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se creó la estructura inicial para mostrar los productos y sus precios según el supermercado. | No | Continuar con la organización de los resultados de comparación. |
 
 
 # Daily´s Sprint 3
@@ -23,9 +23,9 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-| [ FR-1 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se terminó la estructura principal de la página y se realizaron ajustes de diseño y navegación. | No | Realizar pruebas de navegación y corregir detalles visuales. |
-| [ FR-2 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se implementó la búsqueda básica de productos y se realizaron pruebas con diferentes términos. | No | Mejorar los resultados de búsqueda y manejar búsquedas sin resultados. |
-| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se avanzó en la visualización de precios y supermercados asociados a cada producto. | No | Integrar los resultados de precios con la información obtenida del buscador. |
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se terminó la estructura principal de la página y se realizaron ajustes de diseño y navegación. | No | Realizar pruebas de navegación y corregir detalles visuales. |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se implementó la búsqueda básica de productos y se realizaron pruebas con diferentes términos. | No | Mejorar los resultados de búsqueda y manejar búsquedas sin resultados. |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se avanzó en la visualización de precios y supermercados asociados a cada producto. | No | Integrar los resultados de precios con la información obtenida del buscador. |
 
 
 
@@ -34,6 +34,6 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-| [ FR-1 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a|
-| [ FR-2 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a|
-| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a|
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a|
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a|
