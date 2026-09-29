@@ -16,8 +16,7 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Mockup:**
 
-<img width="131" height="294" alt="image" src="https://github.com/user-attachments/assets/f59b7c04-a5c5-4e18-b4f2-9fc599538a3f" />
-
+<img width="265" height="573" alt="image" src="https://github.com/user-attachments/assets/5cfb5782-1891-4b1e-9db2-8efaf361bc68" />
 ---
 
 ### HU-02 — Edición de perfil
@@ -31,6 +30,9 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Mockup:**
 
+<img width="265" height="571" alt="image" src="https://github.com/user-attachments/assets/47cd0a8e-0b93-4d52-8487-9a7889e50746" />
+
+
 ---
 
 ### HU-03 — Búsqueda de productos
@@ -43,6 +45,9 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 **Puntos:** 5 | **Prioridad:** Alta | **RF asociado:** RF-02
 
 **Mockup:**
+
+<img width="265" height="568" alt="image" src="https://github.com/user-attachments/assets/4a83bf00-7783-4928-8d2e-3371afad713d" />
+
 
 ---
 
