@@ -30,7 +30,17 @@
 
 
 # Daily´s Sprint 4
-### 28/09/2026
+### 28/09/2026 11:23 pm
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se realizaron pruebas de la página principal y se corrigieron errores de diseño y navegación encontrados.| No | Dejar lista la página principal para su integración con las demás funcionalidades. |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se mejoró la funcionalidad de búsqueda y se agregaron validaciones para evitar búsquedas incorrectas o vacías. | No  | Integrar el buscador con la estructura de productos. |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se implementó la presentación de precios de diferentes supermercados y se ajustó el formato de comparación. | No  | Realizar pruebas con diferentes productos y precios. |
+
+
+# Daily´s Sprint 5
+### 30/09/2026
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
