@@ -1,4 +1,6 @@
 # Daily´s Sprint 1
+
+## Sprint 1
 ### 21/09/2026 9:27 pm
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
@@ -58,6 +60,7 @@
 | [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se validó la comparación de precios entre supermercados y se realizaron pruebas de integración. | No  | Corregir detalles finales y preparar la HU para la entrega del Sprint.|
 
 
+## Sprint 2
 
 # Daily´s Sprint 7
 ### 05/10/2026 20:13
