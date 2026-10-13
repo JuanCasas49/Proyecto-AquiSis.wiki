@@ -59,7 +59,7 @@
 
 
 
-# Daily´s Sprint 6
+# Daily´s Sprint 7
 ### 05/10/2026
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
@@ -68,7 +68,7 @@
 | [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
 | [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
 
-# Daily´s Sprint 6
+# Daily´s Sprint 8
 ### 07/10/2026
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
@@ -78,7 +78,7 @@
 | [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
 
 
-# Daily´s Sprint 6
+# Daily´s Sprint 9
 ### 10/10/2026
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
@@ -88,7 +88,7 @@
 | [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
 
 
-# Daily´s Sprint 6
+# Daily´s Sprint 10
 ### 12/10/2026
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
@@ -98,7 +98,7 @@
 | [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
 
 
-# Daily´s Sprint 6
+# Daily´s Sprint 11
 ### 14/10/2026
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
