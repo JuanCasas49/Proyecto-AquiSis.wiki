@@ -92,7 +92,10 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Puntos:** 5 | **Prioridad:** Alta | **RF asociado:** RF-05
 
-**Criterios de aceptación:**
+**Mockup:**
+
+<img width="132" height="287" alt="image" src="https://github.com/user-attachments/assets/f666fa91-4303-481f-bcbb-39d528732693" />
+
 
 ---
 
@@ -105,6 +108,10 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 
 **Puntos:** 8 | **Prioridad:** Media | **RF asociado:** RF-06
 
+**Mockup:**
+
+<img width="131" height="288" alt="image" src="https://github.com/user-attachments/assets/c5c55679-9354-4906-9a27-4a44f3b283c3" />
+
 ---
 
 ### HU-08 — Registro colaborativo de precios
@@ -115,6 +122,10 @@ Cada historia incluye criterios de aceptación y estimación en puntos de histor
 - El precio queda en estado "pendiente" hasta ser validado.
 
 **Puntos:** 5 | **Prioridad:** Alta | **RF asociado:** RF-07
+
+**Mockup:**
+
+<img width="131" height="288" alt="image" src="https://github.com/user-attachments/assets/6b366a98-e6d1-4905-9209-d59b47d36ee7" />
 
 ---
 
