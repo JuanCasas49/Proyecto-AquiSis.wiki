@@ -12,8 +12,8 @@
 
 | Código HU | Nombre de HU | PHU | Responsable |
 |:---------:|--------------|:---:|-------------|
-| RF-06 | Preparación de ambiente y pagina principal | 5 | Juan Andrés Rodriguez |
-| RF-07 | Búsqueda de productos | 5 | Juan Pablo Rodriguez |
-| RF-08 | Comparación de precios entre supermercados | 8 | Santiago Parada Vela |
+| RF-06 | Gestión de listas de mercado | 5 | Juan Andrés Rodriguez |
+| RF-07 | Cálculo de valor y ahorro de la lista | 8 | Juan Pablo Rodriguez |
+| RF-08 | Registro colaborativo de precios | 5 | Santiago Parada Vela |
 | **Total PHU Sprint 1** | | **18** | |
 
