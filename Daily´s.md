@@ -44,6 +44,65 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a|
-| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a|
-| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se finalizó la página principal y se integraron los componentes necesarios para conectar las funcionalidades del sistema. | No | Realizar pruebas generales y apoyar la integración del sistema. |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se realizaron pruebas del buscador y se corrigieron errores encontrados durante las pruebas. | No | Integrar definitivamente la búsqueda con la comparación de precios.|
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se realizaron pruebas de comparación entre supermercados y se corrigieron errores en la presentación de los precios. | No  | Finalizar la funcionalidad y preparar las pruebas de integración. |
+
+# Daily´s Sprint 6
+### 03/10/2026
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se realizaron pruebas finales de la página principal y se verificó su funcionamiento junto con las demás funcionalidades. | No  | Apoyar las pruebas finales y solucionar posibles errores del Sprint.|
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se verificó el funcionamiento completo de la búsqueda de productos y su integración con los resultados. | No  | Corregir errores finales y dejar la HU preparada para revisión.|
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se validó la comparación de precios entre supermercados y se realizaron pruebas de integración. | No  | Corregir detalles finales y preparar la HU para la entrega del Sprint.|
+
+
+
+# Daily´s Sprint 6
+### 05/10/2026
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
+
+# Daily´s Sprint 6
+### 07/10/2026
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
+
+
+# Daily´s Sprint 6
+### 10/10/2026
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
+
+
+# Daily´s Sprint 6
+### 12/10/2026
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
+
+
+# Daily´s Sprint 6
+### 14/10/2026
+
+|  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
+|:---------:|--------------|:---:|-------------|-------------|
+| [ FR-3 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a |
+| [ FR-4 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
+| [ FR-5 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
