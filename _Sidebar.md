@@ -19,7 +19,7 @@
 ### Sprint 1
 - [Sprint 1](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Sprint)
 - [Daily´s](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Daily%C2%B4s)
-- [Retrospectiva](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Sprint)
+- [Retrospectiva](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Retrospectiva-1)
 - [Review](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Daily%C2%B4s)
 
 ### Sprint 2
