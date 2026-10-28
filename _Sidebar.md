@@ -24,7 +24,7 @@
 
 ### Sprint 2
 - [Sprint 2](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Sprint-2)
-- [Daily´s](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Daily%C2%B4s)
+- [Daily´s](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Daily%C2%B4s-Sprint-2)
 - [Retrospectiva](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Retrospectiva-2)
 - [Review](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Review-2)
 
