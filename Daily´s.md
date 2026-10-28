@@ -1,5 +1,3 @@
-## Sprint 1
-
 ### Daily´s Sprint 1
 ### 21/09/2026 9:27 pm
 
