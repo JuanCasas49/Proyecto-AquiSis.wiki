@@ -39,6 +39,6 @@
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
-| [ FR-6 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | n/a | n/a | n/a |
-| [ FR-7 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | n/a | n/a | n/a |
-| [ FR-8 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | n/a | n/a | n/a |
+| [ FR-6 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Juan Andrés Rodriguez | Se realizaron pruebas de gestión de múltiples listas y se corrigieron errores en la edición de cantidades. | No | Integrar la gestión de listas con los productos y precios existentes en la aplicación.|
+| [ FR-7 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) | Juan Pablo Rodriguez  | Se verificaron los totales y los porcentajes de ahorro con diferentes combinaciones de precios. | No | Integrar los resultados de comparación con las listas de mercado y corregir posibles inconsistencias. |
+| [ FR-8 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se probaron los registros de precios y el almacenamiento de las evidencias fotográficas. | No | Verificar que cada precio quede pendiente de validación y corregir posibles errores. |
