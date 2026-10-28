@@ -1,4 +1,4 @@
-# Retrospectiva del Sprint 1
+
 
 **Proyecto:** AquíSis  
 **Período:** 21 de septiembre de 2026 – 14 de octubre de 2026  
