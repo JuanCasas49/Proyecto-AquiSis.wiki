@@ -1,4 +1,4 @@
-### Daily´s Sprint 1
+### Daily´s Sprint 2
 ### 17/10/2026 20:13
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
