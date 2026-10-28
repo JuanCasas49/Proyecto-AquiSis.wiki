@@ -1,5 +1,3 @@
-Sprint #1
-
 | Código HU | Nombre de HU | PHU | Responsable |
 |:---------:|--------------|:---:|-------------|
 | RF-03 | Preparación de ambiente y pagina principal | 5 | Juan Andrés Rodriguez |
