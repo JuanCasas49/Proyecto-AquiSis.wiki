@@ -1,5 +1,3 @@
-#  Review del Sprint 1
-
 **Proyecto:** AquíSis  
 **Período:** 21 de septiembre de 2026 – 14 de octubre de 2026  
 **Objetivo del Sprint:** Construcción, diseño e integración del flujo principal del sistema: navegación base, motor de búsqueda de productos y módulo de comparación de precios entre supermercados.
