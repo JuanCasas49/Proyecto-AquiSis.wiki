@@ -1,4 +1,3 @@
-# Sprint #2
 
 | Código HU | Nombre de HU | PHU | Responsable |
 |:---------:|--------------|:---:|-------------|
