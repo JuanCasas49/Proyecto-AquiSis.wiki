@@ -35,7 +35,7 @@
 | [ FR-8 ](https://github.com/JuanCasas49/Proyecto-AquiSis/wiki/Historias-de-usuario) |Santiago Parada Vela | Se implementó el estado pendiente para los precios registrados y se avanzó en el manejo de las evidencias fotográficas. | No | Validar el registro de precios con y sin fotografía. |
 
 ### Daily´s Sprint 5
-### 26/10/2026 
+### 26/10/2026  10:10
 
 |  HU | Development| ¿Que han hecho? | Existe algun Bloqueante | ¿Que voy hacer?|
 |:---------:|--------------|:---:|-------------|-------------|
