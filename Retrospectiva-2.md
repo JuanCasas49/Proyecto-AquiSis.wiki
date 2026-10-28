@@ -1,4 +1,4 @@
-# Retrospectiva del Sprint 2 (Starfish Model)
+
 
 **Proyecto:** AquíSis  
 **Período:** 17 de octubre de 2026 – 26 de octubre de 2026  
